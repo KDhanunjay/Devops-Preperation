@@ -2,7 +2,7 @@
 
 ## Question
 
-**Q1.** A Linux server CPU utilization is 100%. How do you troubleshoot it?
+###**Q1.** A Linux server CPU utilization is 100%. How do you troubleshoot it?
 
 ## Sample Answer
 
